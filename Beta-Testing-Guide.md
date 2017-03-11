@@ -1,11 +1,11 @@
-## Welcome! 
+# Welcome! 
 Thank you to those who have volunteered to help best test the MVP of the GitHub Dashboard!  As a beta tester, I am hoping to get some feedback from you both about the product and a technology of this project.  Please make sure you have reviewed all the other wiki [sections](https://github.com/thescientist13/github-dashboard/wiki) and then let's begin.
 
 
 ## Slack
 A slack channel is available for general communication / inquiries and can be used to initially report / help shape issue requests.  Please feel free to reach out to me get access.
 
-### Testing the Product
+## Testing the Product
 In general,  I am mostly looking for ease of use and intuitiveness around what the product does for the user:  
 - Was it easy to install?
 - Is it performant?
