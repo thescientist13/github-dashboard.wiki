@@ -1,1 +1,1 @@
-Goes Here
+Welcome, and thank you to those who have volunteered to help best test the MVP of the GitHub Dashboard!
