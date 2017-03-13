@@ -5,7 +5,8 @@ Thank you to those who have volunteered to help best test the MVP of the GitHub 
 ## Slack
 A slack channel is available for general communication / inquiries and can be used to initially report / help shape issue requests.  Please feel free to reach out to me get access.
 
-## Testing the Product
+## Testing
+### Testing the Product
 In general,  I am mostly looking for ease of use and intuitiveness around what the product does for the user:  
 - Was it easy to install?
 - Is it performant?
@@ -28,5 +29,9 @@ For features / improvements, please include:
 1. How a user would use it (steps preferable)
 1. What feature it might currently impacts (user details, navigation, following and / or personal, etc)
 
-## Testing the Technology
+### Testing the Technology
 For those familiar with JavaScript, please feel free to review the source and provide any constructive criticism on the build, tools, implementation, app structure, component  structure, etc.  This is my first React project so generally curious on how it came out from a technical perspective.
+
+## Known Issues
+Please check out the [issue](https://github.com/thescientist13/github-dashboard/issues) tracker to get an idea of what's being / been requested feature wise, and what bugs are currently reported.
+
