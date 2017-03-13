@@ -1,5 +1,5 @@
 ## Upgrade Process
-To upgrade to a newer version of GitHub Dashboard, please execute the follow
+To upgrade to a newer version of GitHub Dashboard, please execute the follow from the root of the cloned repository.
 ```bash
 $ git checkout master
 $ git pull origin master
