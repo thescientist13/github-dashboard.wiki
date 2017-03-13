@@ -1,3 +1,6 @@
+## Workflow
+For those contributing, make sure you have forked this repo before you start working on it.  [Here](https://github.com/sevntu-checkstyle/sevntu.checkstyle/wiki/Development-workflow-with-Git:-Fork,-Branching,-Commits,-and-Pull-Request) is a good guide on that.
+
 ## Architecture
 This project is intended to be as closely aligned with modern day JavaScript standards and conventions by leveraging as
 much from the ES6 / ES7 language specification as it can.  The tools being used in the application are:
