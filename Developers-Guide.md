@@ -46,7 +46,7 @@ For local development, you can enable file watching like so
 `yarn run test -- --watch`
 
 ### Snapshot Testing
-Snapshot testing will be implemented for certain components that are very DMO heavy with lots of permutations, like the `RepositoriesTable` component.
+[Snapshot testing](https://facebook.github.io/jest/docs/snapshot-testing.html) will be implemented for certain components that are very DMO heavy with lots of permutations, like the `RepositoriesTable` component.
 
 To update a snapshot, use this command
 `./node_modules/.bin/jest --config ./jest.config.json --updateSnapshot`
