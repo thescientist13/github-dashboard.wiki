@@ -1,15 +1,15 @@
 ## GitHub Dashboard
 ![GitHub Dashboard](https://s3.amazonaws.com/hosted.thegreenhouse.io/oss-projects/github-dashboard/github-dashboard.png)
-GitHub Dashboard application (at present) is intended to be a simple aggregator of all GitHub repos you personally maintain or subscribe to (watching on GitHub) and view open issues and any assigned issues.  The features are pretty simple for now, but there are more [planned](https://github.com/thescientist13/github-dashboard/milestone/4) and we always welcome feature requests!
+GitHub Dashboard application (at present) is intended to be a simple aggregator of all GitHub repos you personally maintain or subscribe to (watching on GitHub) and view open issues and any assigned issues.  The features are pretty simple for now, but there are more [planned](https://github.com/thescientist13/github-dashboard/milestone/4) and we always welcome feature requests!  (and pull requests!)
 
 ## The Dashboard ("Home Page")
-Essentially there is there one main "home" page where a user can choose to view either the repos they are following, or their own using the links on the left.  Following is the default option when starting the application.  User details are shown on the left.
+Essentially there is one "home" page (the dashboard view) the where a user can choose to view either the repos they are following (subscriptions), or their own repositories using the links on the left.  Following is the default option when starting the application.  User details are shown on the left.
 
 ### Navigation
 A user can opt to view either their own repos (personal) or those that they are watching on GitHub (following / subscribed).    Clicking the link will change the display on the right appropriately.
 
 ### User Details
-The user's avatar and name are displayed on the left.  This is pulled from the GitHub API.
+The user's avatar and username are displayed on the left.  This is pulled from the GitHub API.
 
 ### Following / Personal Repos
 Although different sets of repositories pulled from GitHub, both function the same way.  
