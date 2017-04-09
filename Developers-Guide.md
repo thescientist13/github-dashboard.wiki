@@ -27,35 +27,23 @@ The _src_ directory contains all relevant source code needed to run the app
 - _index.tsx_ - main entry point into the application
 - _components/_ - reusable (generally non "state" derived) UI component classes
 - _services/_ - classes for interacting with 3rd party APIs or other non UI related functionality
-- _stores/_ - Redux reducers
+- _stores/_ - Redux store / reducers
 - _views/_ - stateful UI component classes wired up to react-router
 
 ## Application Design
-### GitHub API Service ("backend")
-The application uses the GitHub API to interact with the GitHub API and define certain entities to represent the objects returned from the GitHub API.  
+State in this application is managed through the interaction of the following three "actors"
+1. **GitHub Service** - This service interacts with the GitHub API directly and models the response data into a more application friendly format (eg. additional meta data, consistent property formatting etc).  Aside from `BootstrapComponent`, the application should never have to interact with this service directly.
+1. **GitHub Store** - A Redux store for higher order data returned from the GitHub API service and what the application should `connect` to if state is needed for a given component
+1. **BootstrapComponent** - This is the principal "startup" component of the application and is mounted on application load and triggers the initial requests to fetch data from the GitHub API service.  It also exposes any callback methods that components may need to continue fetching more data (eg. "Load More" functionality)
 
-These are **private** (internal) interface to the service, like directly modeling specific API responses, and then just public ones intended to be used by the application
+Essentially, state all boils down to collections around these three primitive entity types defined with TypeScript interfaces:
+- User: details about the current user
+- Repository: information about a repository like issue and pull request count, issues array, etc
+- Issue: information about an issue.  Two important notes here: The GitHub API considers a PR to be a property of an issue (eg. a PR is just a kind of issue), and so for convenience distinction is made at the repository entity level.  Issue information requires an API call of its own, so for that reasons issues need to be mapped to repos by the application (which happen in the `BootstrapComponent` for now)
 
-####  
-- Headers: part of an API response, are used to check if there are more repos to load from the API, due to 30 count rate limit
-- User: user details about the current user
-- Repository: information about a repository like issue and pull request count, issues, etc
-- Issue: information about an issue.  The GitHub API considers a PR to be a property of an issue
+In some cases there are "higher-order" interfaces to better define collections + meta-data, like the `RepositoriesInterface`.
 
-> Developer Note: All GitHub collections are arrays, i.e. `Array<GitHubUserInterface>`
-
-The following interfaces (`exports`) are exposed to ensure an application friendly contract for the application to use in the store and components.  Aside from the `Bootstrap` component, the application's components should deal only with the store.  The **public** (application) facing entities for the store are:
-- User:
-- Repositories: By default and by design of the GitHub API, issues have to be requested separately by the application.
-- Issues (for a repository): This is public only because issues have to be fetched independently of repositories, so this interface needs be made public
-
-## GitHub Store
-The GitHub store should be used to manage data from the GitHub API.  This needs to be handled by the application at this point.
-
-### Bootstrap Component
-The Bootstrap component is in charge of pull data from the GitHub API (like repositories and issues) and adding that to the store.  The application is only allowed to talk to the store.
-
->>> Developer Note: The GitHub API has a seperate issues API, so that's why issues need to be fetched independently, and in 30 count increments.
+> Developer's Note: Since the GitHub API Service manages all data coming out of the GitHub API and models that, all interfaces are managed in that file.
 
 ## Tasks
 #### Running the app
