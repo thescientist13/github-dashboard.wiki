@@ -1,5 +1,5 @@
 ## GitHub Dashboard
-![GitHub Dashboard](https://s3.amazonaws.com/hosted.thegreenhouse.io/oss-projects/github-dashboard/github-dashboard-v1.0.0.png)
+![GitHub Dashboard](https://s3.amazonaws.com/hosted.thegreenhouse.io/oss-projects/github-dashboard/github-dashboard-v1.1.0.png)
 GitHub Dashboard application (at present) is intended to be a simple aggregator of all GitHub repos you personally maintain or subscribe to (watching on GitHub) and view open issues and any assigned issues.  The features are pretty simple for now, but there are more [planned](https://github.com/thescientist13/github-dashboard/milestone/4) and we always welcome feature requests!  (and pull requests!)
 
 ## The Dashboard ("Home Page")
