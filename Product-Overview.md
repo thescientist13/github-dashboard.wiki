@@ -17,3 +17,6 @@ Although different sets of repositories pulled from GitHub, both function the sa
 - If on any issue or PR the user is an assignee, then the row is highlighted to indicate "attention"
 - Clicking any repo will open a new browser window a load that repo
 - If a user has more than 30 repos available, a "Load More" button will display at the bottom of the table, allowing the user to continuously load more repos / issues until the end has been reached.
+
+#### Filtering (released in v1.1.0)
+At present, a search term can be input into the input field to filter the displayed repository list by repository name.  
