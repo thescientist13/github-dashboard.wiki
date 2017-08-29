@@ -1,5 +1,5 @@
 #### I started the app and all I see is a white page.
-Check the console and / or networks tab for your browser.  If you see 401s then that means the setup for the application failed.  Try the following to see if it resolves the issue:
+Check the console and / or networks tab for your browser.  If you see 401s or 404s then that means the setup for the application failed.  Try the following to see if it resolves the issue:
 1. Make sure you've run `yarn run setup`
 1. Make sure you have generated an access token with the correct permissions
 1. Make sure you've set your username and access token correctly in _src/services/credentials.ts_.
